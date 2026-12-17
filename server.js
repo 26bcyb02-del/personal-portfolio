@@ -4,7 +4,7 @@ const cors = require("cors");
 const sqlite3 = require("sqlite3").verbose();
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Middleware
 app.use(cors());
@@ -38,10 +38,6 @@ app.get("/api/status", (req, res) => {
     });
 });
 
-// Start server
-app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
-});
 
 // Receive and save contact messages
 app.post("/api/messages", (req, res) => {
@@ -73,4 +69,8 @@ app.post("/api/messages", (req, res) => {
             id: this.lastID
         });
     });
+});
+// Start server
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
 });
