@@ -1,5 +1,9 @@
 # Adhil | Developer Portfolio
+## 📸 Portfolio Preview
 
+![Desktop Portfolio Preview](screenshots/desktop-preview.webp)
+
+[🌐 View Live Website](https://personal-portfolio-1c1c.onrender.com)
 A personal portfolio website showcasing my profile, skills, projects, and contact information.
 
 ## 🌐 Live Website
